@@ -3,72 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Máquinas · Alcaíno Maquinaria</title>
-<meta name="description" content="Alcaíno Maquinarias: servicio de maquinaria pesada en Parral, Región del Maule. Bulldozers CAT D9R, D9N, D8N, D6 y D4; excavadoras CAT, Doosan y Komatsu; camión Volvo con cama baja.">
-<link rel="icon" href="img/logo.png">
+<title>Máquinas · Alcaino Maquinarias</title>
+<meta name="description" content="Bulldozers CAT D9R, D9N, D8N, D6 y D4; excavadoras CAT 320D2 L, Doosan y Komatsu; camión Volvo FM11 con cama baja.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-
 <header class="top">
-  <div class="wrap">
-    <a class="marca" href="index.html"><img src="img/logo.png" alt="Logo Alcaíno Maquinarias"><span><b>Alcaíno Maquinarias</b><small>Maquinaria pesada · Parral</small></span></a>
-    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+  <div class="wrap top-in">
+    <a class="marca" href="index.html" aria-label="Alcaino Maquinarias, inicio"><img src="img/logo-simbolo.svg" alt="" width="84" height="41"><i class="marca-linea" aria-hidden="true"></i><span><b>ALCAINO</b><small>MAQUINARIAS</small></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
     <nav class="menu" id="menu" aria-label="Páginas">
-      <a href="index.html">Inicio</a>
-      <a href="servicios.html">Servicios</a>
-      <a href="maquinas.html" class="on" aria-current="page">Máquinas</a>
-      <a href="trabajos.html">Trabajos Realizados</a>
-      <a href="contacto.html">Contacto</a>
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="maquinas.html" class="on" aria-current="page">Máquinas</a>
+        <a href="trabajos.html">Trabajos</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="nav-tel" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>WhatsApp</small>+56 9 9128 0516</span></a>
+        <a class="nav-cta" href="contacto.html">Cotizar ahora</a>
     </nav>
   </div>
 </header>
-
-<section class="titulo foto"><h1>Máquinas</h1></section>
+<section class="titulo">
+  <div class="wrap"><p class="eti">Alcaino Maquinarias</p><h1>Máquinas</h1><p>Equipos propios, mantenidos por nosotros.</p></div>
+</section>
 
 <section class="sec">
-  <div class="wrap">
-    <div class="flota">
-      <div class="tipo">
-        <img src="img/dos-bulldozers.jpg" alt="Bulldozers Caterpillar trabajando" loading="lazy">
-        <div><h3>Bulldozers</h3><ul><li>CAT D9R</li><li>CAT D9N</li><li>CAT D8N</li><li>CAT D6</li><li>CAT D4</li></ul></div>
-      </div>
-      <div class="tipo">
-        <img src="img/cama-baja-patio.jpg" alt="Excavadoras en el patio de la empresa" loading="lazy">
-        <div><h3>Excavadoras</h3><ul><li>CAT 320D2 L</li><li>Doosan Solar 225LC-V</li><li>Komatsu PC120</li></ul></div>
-      </div>
-      <div class="tipo">
-        <img src="img/d9n-cama-baja.jpg" alt="Bulldozer cargado en la cama baja" loading="lazy">
-        <div><h3>Camión</h3><ul><li>Volvo FM11 430 HP + cama baja</li></ul></div>
-      </div>
+  <div class="wrap flota">
+    <article class="tipo rev">
+      <img src="img/bulldozer-ripper.jpg" alt="Bulldozer Caterpillar con ripper" loading="lazy">
+      <div><h2>Bulldozers</h2><ul><li>CAT D9R</li><li>CAT D9N</li><li>CAT D8N</li><li>CAT D6</li><li>CAT D4</li></ul></div>
+    </article>
+    <article class="tipo rev">
+      <img src="img/cama-baja-patio.jpg" alt="Excavadoras en el patio de la empresa" loading="lazy">
+      <div><h2>Excavadoras</h2><ul><li>CAT 320D2 L</li><li>Doosan Solar 225LC-V</li><li>Komatsu PC120</li></ul></div>
+    </article>
+    <article class="tipo rev">
+      <img src="img/d9n-cama-baja.jpg" alt="Bulldozer cargado en la cama baja" loading="lazy">
+      <div><h2>Camión</h2><ul><li>Volvo FM11 430 HP + cama baja</li></ul></div>
+    </article>
+  </div>
+</section>
+<section class="cta">
+  <div class="wrap cta-in">
+    <div><h2>¿Tiene un terreno que preparar?</h2><p>Cuéntenos dónde es y qué necesita, y le respondemos con una cotización.</p></div>
+    <div class="cta-btns">
+      <a class="btn wa-btn" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp</a>
+      <a class="btn claro" href="mailto:alcainomaquinarias@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Enviar correo</a>
     </div>
   </div>
 </section>
-
 <footer class="pie">
-  <div class="wrap pie-cols">
-    <div>
-      <img src="img/logo.png" alt="" width="64" height="64">
+  <div class="wrap pie-in">
+    <div class="pie-marca">
+      <a class="marca" href="index.html" aria-label="Alcaino Maquinarias, inicio"><img src="img/logo-simbolo.svg" alt="" width="84" height="41"><i class="marca-linea" aria-hidden="true"></i><span><b>ALCAINO</b><small>MAQUINARIAS</small></span></a>
       <p>Servicio de maquinaria pesada en Parral, Región del Maule, desde 2012.</p>
     </div>
-    <div>
+    <nav class="pie-links" aria-label="Páginas">
       <h4>Páginas</h4>
-      <a href="servicios.html">Servicios</a><a href="maquinas.html">Máquinas</a><a href="trabajos.html">Trabajos Realizados</a><a href="contacto.html">Contacto</a>
-    </div>
-    <div>
+      <a href="servicios.html">Servicios</a><a href="maquinas.html">Máquinas</a><a href="trabajos.html">Trabajos</a><a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="pie-contacto">
       <h4>Contacto</h4>
-      <a class="ig-mini" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +56 9 9128 0516</a>
-      <a href="mailto:alcainomaquinarias@gmail.com">alcainomaquinarias@gmail.com</a>
-      <a class="ig-mini" href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener" aria-label="Instagram de Alcaíno Maquinarias"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @alcaino.maquinarias</a>
+      <p>+56 9 9128 0516<br>alcainomaquinarias@gmail.com<br>Parral, Región del Maule</p>
+      <div class="redes">
+        <a class="red wa" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+        <a class="red ig" href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a class="red mail" href="mailto:alcainomaquinarias@gmail.com" aria-label="Correo"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+      </div>
     </div>
   </div>
-  <p class="copy">© Alcaíno Maquinarias · alcainomaquinarias.cl</p>
+  <p class="copy">© Alcaino Maquinarias · alcainomaquinarias.cl</p>
 </footer>
-<a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>¿Dudas?</small>Escríbenos</span></a>
 <script src="menu.js"></script>
 </body>
 </html>
