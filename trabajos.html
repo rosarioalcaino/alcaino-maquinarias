@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trabajos Realizados · Alcaíno Maquinaria</title>
+<meta name="description" content="Alcaíno Maquinarias: servicio de maquinaria pesada en Parral, Región del Maule. Fotos de trabajos realizados.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="Logo Alcaíno Maquinarias">Maquinaria Pesada</a>
+    <nav class="menu" aria-label="Páginas">
+      <a href="index.html">Página principal</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="maquinas.html">Máquinas</a>
+      <a href="trabajos.html" class="on" aria-current="page">Trabajos Realizados</a>
+      <a href="mision-vision.html">Misión y Visión</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<section class="titulo"><h1>Trabajos Realizados</h1></section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="destacados">
+      <article><h3>Proyecto fotovoltaico</h3><p>Nivelación de terreno para la instalación de una planta de paneles solares, junto a una empresa española.</p></article>
+      <article><h3>Acumuladores de agua en Fresia</h3><p>Construcción de cortinas para acumuladores de agua y nivelación de terreno, con las máquinas trabajando al menos tres meses en la zona.</p></article>
+    </div>
+    <h2 style="margin-top:70px">Fotos</h2>
+    <div class="grupo">
+      <div class="fotos">
+        <button type="button" data-t="Dos bulldozers en preparación de suelo"><img src="img/dos-bulldozers.jpg" alt="Dos bulldozers en preparación de suelo" loading="lazy"></button>
+        <button type="button" data-t="Habilitación de terreno"><img src="img/habilitacion-terreno.jpg" alt="Habilitación de terreno" loading="lazy"></button>
+        <button type="button" data-t="Trabajo en potrero"><img src="img/bulldozer-potrero.jpg" alt="Trabajo en potrero" loading="lazy"></button>
+        <button type="button" data-t="Bulldozer D8N en faena"><img src="img/d8n-faena.jpg" alt="Bulldozer D8N en faena" loading="lazy"></button>
+        <button type="button" data-t="Bulldozer Caterpillar"><img src="img/bulldozer-bandera.jpg" alt="Bulldozer Caterpillar" loading="lazy"></button>
+        <button type="button" data-t="Bulldozer con ripper"><img src="img/bulldozer-ripper.jpg" alt="Bulldozer con ripper" loading="lazy"></button>
+      </div>
+      <h3>Movimiento de tierra</h3>
+    </div>
+    <div class="grupo">
+      <div class="fotos">
+        <button type="button" data-t="Bulldozer D9N sobre cama baja"><img src="img/d9n-cama-baja.jpg" alt="Bulldozer D9N sobre cama baja" loading="lazy"></button>
+        <button type="button" data-t="Traslado de bulldozer"><img src="img/traslado-atardecer.jpg" alt="Traslado de bulldozer al atardecer" loading="lazy"></button>
+        <button type="button" data-t="Equipo cargado en cama baja"><img src="img/cama-baja-patio.jpg" alt="Equipo cargado en cama baja" loading="lazy"></button>
+      </div>
+      <h3>Traslados</h3>
+    </div>
+    <dialog id="lb" aria-label="Foto ampliada"><button class="x" type="button" aria-label="Cerrar">×</button><img id="lb-img" alt=""><p id="lb-t"></p></dialog>
+  </div>
+</section>
+
+<footer>Alcaíno Maquinarias · Parral, Chile · <a href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener">Instagram</a></footer>
+
+<script>
+{
+const lb=document.getElementById('lb'),li=document.getElementById('lb-img'),lt=document.getElementById('lb-t');
+document.querySelectorAll('.fotos button').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');li.src=i.src;li.alt=i.alt;lt.textContent=b.dataset.t;try{lb.showModal()}catch(_){}}));
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.closest('.x'))lb.close()});
+}
+</script>
+</body>
+</html>
