@@ -9,25 +9,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="marca" href="index.html"><img src="img/logo.png" alt="Logo Alcaíno Maquinarias">Maquinaria Pesada</a>
-    <nav class="menu" aria-label="Páginas">
-      <a href="index.html">Página principal</a>
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="Logo Alcaíno Maquinarias"><span><b>Alcaíno Maquinarias</b><small>Maquinaria pesada · Parral</small></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+    <nav class="menu" id="menu" aria-label="Páginas">
+      <a href="index.html">Inicio</a>
       <a href="servicios.html">Servicios</a>
       <a href="maquinas.html" class="on" aria-current="page">Máquinas</a>
       <a href="trabajos.html">Trabajos Realizados</a>
-      <a href="mision-vision.html">Misión y Visión</a>
       <a href="contacto.html">Contacto</a>
     </nav>
   </div>
 </header>
 
-<section class="titulo"><h1>Máquinas</h1></section>
+<section class="titulo foto"><h1>Máquinas</h1></section>
 
 <section class="sec">
   <div class="wrap">
@@ -48,6 +49,26 @@
   </div>
 </section>
 
-<footer>Alcaíno Maquinarias · Parral, Chile · <a href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener">Instagram</a></footer>
+<footer class="pie">
+  <div class="wrap pie-cols">
+    <div>
+      <img src="img/logo.png" alt="" width="64" height="64">
+      <p>Servicio de maquinaria pesada en Parral, Región del Maule, desde 2012.</p>
+    </div>
+    <div>
+      <h4>Páginas</h4>
+      <a href="servicios.html">Servicios</a><a href="maquinas.html">Máquinas</a><a href="trabajos.html">Trabajos Realizados</a><a href="contacto.html">Contacto</a>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <a class="ig-mini" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +56 9 9128 0516</a>
+      <a href="mailto:alcainomaquinarias@gmail.com">alcainomaquinarias@gmail.com</a>
+      <a class="ig-mini" href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener" aria-label="Instagram de Alcaíno Maquinarias"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @alcaino.maquinarias</a>
+    </div>
+  </div>
+  <p class="copy">© Alcaíno Maquinarias · alcainomaquinarias.cl</p>
+</footer>
+<a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<script src="menu.js"></script>
 </body>
 </html>

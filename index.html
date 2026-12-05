@@ -9,31 +9,42 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
 <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="marca" href="index.html"><img src="img/logo.png" alt="Logo Alcaíno Maquinarias">Maquinaria Pesada</a>
-    <nav class="menu" aria-label="Páginas">
-      <a href="index.html" class="on" aria-current="page">Página principal</a>
+    <a class="marca" href="index.html"><img src="img/logo.png" alt="Logo Alcaíno Maquinarias"><span><b>Alcaíno Maquinarias</b><small>Maquinaria pesada · Parral</small></span></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">☰</button>
+    <nav class="menu" id="menu" aria-label="Páginas">
+      <a href="index.html" class="on" aria-current="page">Inicio</a>
       <a href="servicios.html">Servicios</a>
       <a href="maquinas.html">Máquinas</a>
       <a href="trabajos.html">Trabajos Realizados</a>
-      <a href="mision-vision.html">Misión y Visión</a>
       <a href="contacto.html">Contacto</a>
     </nav>
   </div>
 </header>
 <section class="portada" id="inicio">
-  <img src="img/bulldozers-al-sol.jpg" alt="Bulldozers Caterpillar trabajando un terreno" fetchpriority="high">
-  <h1>ALCAÍNO MAQUINARIAS</h1>
+  <img src="img/bulldozer-bandera.jpg" alt="Bulldozer Caterpillar de Alcaíno Maquinarias al atardecer" fetchpriority="high">
+  <div class="portada-txt">
+    <h1>ALCAÍNO MAQUINARIAS</h1>
+    <p>Bulldozers y excavadoras para el campo y la construcción · Región del Maule</p>
+    <div class="acciones"><a class="btn lleno" href="contacto.html">Pedir cotización</a><a class="btn borde" href="servicios.html">Ver servicios</a></div>
+  </div>
 </section>
 
 <div class="franja">
   <p>Alcaíno Maquinaria parte como una pequeña empresa en el año 2012 en Parral. Se ha ganado el prestigio dentro de la Región del Maule por su excelente trabajo y dedicación. Gracias a los años de experiencia ha podido enfrentarse a proyectos cada vez más desafiantes.</p>
   <small>Parral, 7ma región, Chile.</small>
+</div>
+
+<div class="logros">
+  <div><b>2012</b><span>Trabajando desde</span></div>
+  <div><b>8</b><span>Máquinas propias (5 bulldozers y 3 excavadoras)</span></div>
+  <div><b>~100 ha</b><span>Trabajadas al mes en temporada de verano</span></div>
 </div>
 
 <div class="tres">
@@ -46,13 +57,51 @@
   <div class="wrap">
     <h2>Lo que hacemos</h2>
     <ul class="serv">
-      <li><b>Subsolado y nivelación de terrenos</b><span>Con bulldozers CAT, para plantaciones, obras y proyectos de paneles solares.</span></li>
+      <li><b>Subsolado, nivelación de terrenos y caminos</b><span>Con bulldozers CAT, para plantaciones, obras y proyectos de paneles solares.</span></li>
       <li><b>Acumuladores de agua, drenes y canales</b><span>Con excavadoras: tranques, drenaje, limpieza de canales y destronque.</span></li>
     </ul>
     <p class="mas"><a href="servicios.html">Ver todos los servicios</a></p>
   </div>
 </section>
 
-<footer>Alcaíno Maquinarias · Parral, Chile · <a href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener">Instagram</a></footer>
+<section class="sec gris">
+  <div class="wrap">
+    <h2>Misión y Visión</h2>
+    <div class="mv">
+    <div><h3>Misión</h3><p>Entregar un servicio de maquinaria pesada responsable y a tiempo, con equipos propios y trato directo con cada cliente.</p></div>
+    <div><h3>Visión</h3><p>Ser una empresa de maquinaria reconocida en la Región del Maule por la calidad de su trabajo.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ig-banda">
+  <div class="wrap">
+    <h2>Síguenos en Instagram</h2>
+    <p>Videos de nuestras máquinas trabajando en terreno.</p>
+    <a class="ig-btn" href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @alcaino.maquinarias</a>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="wrap pie-cols">
+    <div>
+      <img src="img/logo.png" alt="" width="64" height="64">
+      <p>Servicio de maquinaria pesada en Parral, Región del Maule, desde 2012.</p>
+    </div>
+    <div>
+      <h4>Páginas</h4>
+      <a href="servicios.html">Servicios</a><a href="maquinas.html">Máquinas</a><a href="trabajos.html">Trabajos Realizados</a><a href="contacto.html">Contacto</a>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <a class="ig-mini" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> +56 9 9128 0516</a>
+      <a href="mailto:alcainomaquinarias@gmail.com">alcainomaquinarias@gmail.com</a>
+      <a class="ig-mini" href="https://www.instagram.com/alcaino.maquinarias/" rel="noopener" aria-label="Instagram de Alcaíno Maquinarias"><i class="fa-brands fa-instagram" aria-hidden="true"></i> @alcaino.maquinarias</a>
+    </div>
+  </div>
+  <p class="copy">© Alcaíno Maquinarias · alcainomaquinarias.cl</p>
+</footer>
+<a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+<script src="menu.js"></script>
 </body>
 </html>
