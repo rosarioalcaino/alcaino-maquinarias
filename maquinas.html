@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="estilos.css?v=6">
+<link rel="stylesheet" href="estilos.css?v=7">
 </head>
 <body>
 <header class="top">
@@ -25,7 +25,7 @@
         <a href="trabajos.html">Trabajos</a>
         <a href="contacto.html">Contacto</a>
         <a class="nav-tel" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>WhatsApp</small>+56 9 9128 0516</span></a>
-        <a class="nav-cta" href="contacto.html">Cotizar ahora</a>
+        <a class="nav-cta" href="contacto.html" data-cotizar>Cotizar ahora</a>
     </nav>
   </div>
 </header>
@@ -80,7 +80,26 @@
   </div>
   <p class="copy">© Alcaino Maquinarias · alcainomaquinarias.cl</p>
 </footer>
+<dialog class="cot" id="cotizar" aria-labelledby="cot-tit">
+  <form id="cot-form" novalidate>
+    <button class="cot-x" type="button" aria-label="Cerrar" data-cerrar><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+    <h2 id="cot-tit">Cotización rápida</h2>
+    <p class="cot-sub">Complete lo que sepa y le respondemos a la brevedad.</p>
+    <div class="cot-grid">
+      <label>Nombre<input name="nombre" autocomplete="name" required></label>
+      <label>Teléfono<input name="telefono" type="tel" autocomplete="tel" inputmode="tel" placeholder="+56 9"></label>
+      <label>Servicio<select name="servicio"><option>Subsolado</option><option>Nivelación de terrenos</option><option>Habilitación de terrenos</option><option>Caminos</option><option>Acumuladores de agua</option><option>Drenes</option><option>Limpieza de canales</option><option>Destronque</option><option>Transporte de maquinaria</option><option>Otro</option></select></label>
+      <label>Comuna o lugar<input name="lugar" placeholder="Ej: Parral, Retiro, Longaví"></label>
+      <label>Superficie aproximada<input name="superficie" placeholder="Ej: 10 ha"></label>
+      <label>¿Para cuándo?<input name="fecha" placeholder="Ej: enero"></label>
+      <label class="ancho">Detalle (opcional)<textarea name="detalle" rows="3" placeholder="Cuéntenos un poco del trabajo"></textarea></label>
+    </div>
+    <p class="cot-error" id="cot-error" role="alert"></p>
+    <button class="btn wa-btn cot-enviar" type="submit"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Enviar por WhatsApp</button>
+    <p class="cot-nota">Se abrirá WhatsApp con su mensaje listo para enviar.</p>
+  </form>
+</dialog>
 <a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>¿Dudas?</small>Escríbenos</span></a>
-<script src="menu.js?v=5"></script>
+<script src="menu.js?v=7"></script>
 </body>
 </html>

@@ -37,3 +37,26 @@ document.querySelectorAll('.rota').forEach(r=>{
   r.addEventListener('mouseenter',()=>clearInterval(t));r.addEventListener('mouseleave',andar);
   andar();
 });
+
+// Formulario de cotización rápida: se abre encima de la página y envía por WhatsApp
+{
+  const d=document.getElementById('cotizar'),f=document.getElementById('cot-form'),err=document.getElementById('cot-error');
+  if(d&&f&&d.showModal){
+    document.querySelectorAll('[data-cotizar]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();err.textContent='';d.showModal();setTimeout(()=>f.nombre.focus(),50)}));
+    d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-cerrar]'))d.close()});
+    f.addEventListener('submit',e=>{
+      e.preventDefault();
+      const v=k=>f[k].value.trim();
+      if(!v('nombre')){err.textContent='Escriba su nombre para continuar.';f.nombre.focus();return}
+      const l=['Hola, quiero cotizar un servicio.','','Nombre: '+v('nombre')];
+      if(v('telefono'))l.push('Teléfono: '+v('telefono'));
+      l.push('Servicio: '+v('servicio'));
+      if(v('lugar'))l.push('Lugar: '+v('lugar'));
+      if(v('superficie'))l.push('Superficie: '+v('superficie'));
+      if(v('fecha'))l.push('Para cuándo: '+v('fecha'));
+      if(v('detalle'))l.push('','Detalle: '+v('detalle'));
+      window.open('https://wa.me/56991280516?text='+encodeURIComponent(l.join('\n')),'_blank','noopener');
+      d.close();f.reset();
+    });
+  }
+}
