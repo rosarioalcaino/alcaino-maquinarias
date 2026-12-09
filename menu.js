@@ -24,3 +24,16 @@
     ns.forEach(n=>io.observe(n));
   }
 }
+
+// Fotos que van cambiando solas en Máquinas
+document.querySelectorAll('.rota').forEach(r=>{
+  const fotos=[...r.querySelectorAll('img')],pts=[...r.querySelectorAll('.puntos button')];
+  if(fotos.length<2)return;
+  let i=0,t=null;
+  const ir=n=>{fotos[i].classList.remove('activa');pts[i].removeAttribute('aria-current');i=(n+fotos.length)%fotos.length;fotos[i].classList.add('activa');pts[i].setAttribute('aria-current','true')};
+  const quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const andar=()=>{if(!quieto){clearInterval(t);t=setInterval(()=>ir(i+1),4000)}};
+  pts.forEach((p,n)=>p.addEventListener('click',()=>{ir(n);andar()}));
+  r.addEventListener('mouseenter',()=>clearInterval(t));r.addEventListener('mouseleave',andar);
+  andar();
+});
