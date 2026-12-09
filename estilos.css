@@ -290,3 +290,6 @@ a.c-card:hover i{transform:scale(1.15) rotate(-6deg)}
 .puntos button::before{content:"";width:9px;height:9px;border-radius:50%;background:rgba(255,255,255,.45);transition:background .3s,width .3s;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 .puntos button[aria-current="true"]::before{background:var(--am);width:22px;border-radius:5px}
 @media(max-width:760px){.tipo:nth-child(even) .rota{order:0}}
+.pie .slogan{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:24px;line-height:1.15;color:#fff;text-transform:uppercase;letter-spacing:.4px;margin:0 0 12px;max-width:22ch}
+.pie .slogan{font-size:28px;max-width:none}
+.pie .slogan span{display:block;font-size:18px;color:var(--am);margin-top:6px;letter-spacing:.6px}
