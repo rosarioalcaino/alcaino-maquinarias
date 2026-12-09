@@ -273,3 +273,9 @@ a.c-card:hover i{transform:scale(1.15) rotate(-6deg)}
   .marca img{width:64px}.marca-linea{height:30px}
   .marca b{font-size:23px}.marca small{font-size:9px;letter-spacing:3.4px}
 }
+
+/* Fotos horizontales nuevas (D9R y D9N) */
+.hero-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hero-foto{aspect-ratio:4/3;max-width:600px;max-height:none}
+.foto-marco{aspect-ratio:4/3;max-height:none}
+@media(max-width:900px){.hero-in{grid-template-columns:1fr}}
