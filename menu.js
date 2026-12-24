@@ -60,3 +60,12 @@ document.querySelectorAll('.rota').forEach(r=>{
     });
   }
 }
+
+// El botón flotante de WhatsApp se esconde mientras hay botones de contacto a la vista, para no taparlos
+{
+  const w=document.querySelector('.wa-flota'),bs=document.querySelectorAll('.hero-btns,.cta-btns'),vis=new Set();
+  if(w&&bs.length&&'IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));w.classList.toggle('oculto',vis.size>0)});
+    bs.forEach(b=>io.observe(b));
+  }
+}
