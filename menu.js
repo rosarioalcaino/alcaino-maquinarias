@@ -4,27 +4,6 @@
   if(b&&m)b.addEventListener('click',()=>{const o=m.classList.toggle('abierto');b.setAttribute('aria-expanded',o);b.innerHTML=o?'<i class="fa-solid fa-xmark" aria-hidden="true"></i>':'<i class="fa-solid fa-bars" aria-hidden="true"></i>';b.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú')});
 }
 
-// Animación: los bloques aparecen suavemente al bajar
-{
-  const els=document.querySelectorAll('.rev');
-  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
-    document.documentElement.classList.add('anima');
-    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}}),{threshold:.12});
-    els.forEach(el=>io.observe(el));
-  }
-}
-
-// Números que cuentan al aparecer
-{
-  const ns=document.querySelectorAll('[data-n]');
-  const corre=el=>{const fin=+el.dataset.n,ini=fin>1000?fin-14:0,pre=el.dataset.pre||'',suf=el.dataset.suf||'',t0=performance.now(),d=1400;
-    const paso=t=>{const k=Math.min(1,(t-t0)/d),v=Math.round(ini+(fin-ini)*(1-Math.pow(1-k,3)));el.textContent=pre+v+suf;if(k<1)requestAnimationFrame(paso)};requestAnimationFrame(paso)};
-  if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){corre(e.target);io.unobserve(e.target)}}),{threshold:.6});
-    ns.forEach(n=>io.observe(n));
-  }
-}
-
 // Fotos que van cambiando solas en Máquinas
 document.querySelectorAll('.rota').forEach(r=>{
   const fotos=[...r.querySelectorAll('img')],pts=[...r.querySelectorAll('.puntos button')];
