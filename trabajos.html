@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Zilla+Slab:wght@600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="estilos.css?v=12">
+<link rel="stylesheet" href="estilos.css?v=13">
 </head>
 <body>
 <header class="top">
@@ -28,45 +28,47 @@
     </nav>
   </div>
 </header>
-<section class="titulo">
-  <div class="wrap"><h1>Trabajos realizados</h1><p>Algunos proyectos y faenas de nuestras máquinas.</p></div>
-  <img src="img/d9r-d9n-terreno.jpg" alt="Bulldozers D9R y D9N en un terreno en preparación" style="object-position:50% 62%" fetchpriority="high">
-</section>
 
-<section class="sec">
-  <div class="wrap">
-    <div class="destacados">
-      <article class="card"><h2>Proyecto fotovoltaico</h2><p>Nivelación de terreno para la instalación de una planta de paneles solares, junto a una empresa española.</p></article>
-      <article class="card"><h2>Acumuladores de agua en Fresia</h2><p>Construcción de cortinas para acumuladores de agua y nivelación de terreno, con las máquinas trabajando al menos tres meses en la zona.</p></article>
-    </div>
-    <h2 class="sub">Galería</h2>
-    <div class="fotos">
-      <button type="button" data-t="Bulldozers D9R y D9N"><img src="img/d9r-d9n-bandera.jpg" alt="Bulldozers D9R y D9N" loading="lazy"></button>
-      <button type="button" data-t="D9R y D9N en preparación de terreno"><img src="img/d9r-d9n-terreno.jpg" alt="D9R y D9N en preparación de terreno" loading="lazy"></button>
-      <button type="button" data-t="D9R y D9N con ripper"><img src="img/d9r-d9n-ripper.jpg" alt="D9R y D9N con ripper" loading="lazy"></button>
-      <button type="button" data-t="Dos bulldozers en preparación de suelo"><img src="img/dos-bulldozers.jpg" alt="Dos bulldozers en preparación de suelo" loading="lazy"></button>
-      <button type="button" data-t="Habilitación de terreno"><img src="img/habilitacion-terreno.jpg" alt="Habilitación de terreno" loading="lazy"></button>
-      <button type="button" data-t="Trabajo en potrero"><img src="img/bulldozer-potrero.jpg" alt="Trabajo en potrero" loading="lazy"></button>
-      <button type="button" data-t="Bulldozer D8N en faena"><img src="img/d8n-faena.jpg" alt="Bulldozer D8N en faena" loading="lazy"></button>
-      <button type="button" data-t="Bulldozer Caterpillar"><img src="img/bulldozer-bandera.jpg" alt="Bulldozer Caterpillar" loading="lazy"></button>
-      <button type="button" data-t="Bulldozer con ripper"><img src="img/bulldozer-ripper.jpg" alt="Bulldozer con ripper" loading="lazy"></button>
-      <button type="button" data-t="Bulldozer D9N sobre cama baja"><img src="img/d9n-cama-baja.jpg" alt="Bulldozer D9N sobre cama baja" loading="lazy"></button>
-      <button type="button" data-t="Traslado de bulldozer"><img src="img/traslado-atardecer.jpg" alt="Traslado de bulldozer" loading="lazy"></button>
-      <button type="button" data-t="Equipo cargado en cama baja"><img src="img/cama-baja-patio.jpg" alt="Equipo cargado en cama baja" loading="lazy"></button>
-      <button type="button" data-t="Bulldozers en terreno"><img src="img/bulldozers-al-sol.jpg" alt="Bulldozers en terreno" loading="lazy"></button>
-    </div>
-    <dialog id="lb" aria-label="Foto ampliada"><button class="x" type="button" aria-label="Cerrar"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><img id="lb-img" alt=""><p id="lb-t"></p></dialog>
+<main class="oscuro">
+<section class="trab-inicio">
+  <h1>Trabajos realizados</h1>
+  <p>Algunos proyectos y faenas de nuestras máquinas.</p>
+</section>
+<section class="proyectos">
+  <article><h2>Proyecto fotovoltaico</h2><p>Nivelación de terreno para la instalación de una planta de paneles solares, junto a una empresa española.</p></article>
+  <article><h2>Acumuladores de agua en Fresia</h2><p>Construcción de cortinas para acumuladores de agua y nivelación de terreno, con las máquinas trabajando al menos tres meses en la zona.</p></article>
+</section>
+<section class="fotos" aria-label="Galería">
+  <div class="hilera">
+    <button type="button" data-t="Bulldozers D9R y D9N" style="--r:1.333"><img src="img/d9r-d9n-bandera.jpg" alt="Bulldozers D9R y D9N" width="1280" height="960" loading="lazy"><span>Bulldozers D9R y D9N</span></button>
+    <button type="button" data-t="Bulldozer Caterpillar" style="--r:0.750"><img src="img/bulldozer-bandera.jpg" alt="Bulldozer Caterpillar" width="768" height="1024" loading="lazy"><span>Bulldozer Caterpillar</span></button>
+    <button type="button" data-t="Habilitación de terreno" style="--r:0.750"><img src="img/habilitacion-terreno.jpg" alt="Habilitación de terreno" width="768" height="1024" loading="lazy"><span>Habilitación de terreno</span></button>
+  </div>
+  <div class="hilera">
+    <button type="button" data-t="Trabajo en potrero" style="--r:0.750"><img src="img/bulldozer-potrero.jpg" alt="Trabajo en potrero" width="768" height="1024" loading="lazy"><span>Trabajo en potrero</span></button>
+    <button type="button" data-t="Bulldozer D8N en faena" style="--r:0.750"><img src="img/d8n-faena.jpg" alt="Bulldozer D8N en faena" width="768" height="1024" loading="lazy"><span>Bulldozer D8N en faena</span></button>
+    <button type="button" data-t="Dos bulldozers en preparación de suelo" style="--r:0.750"><img src="img/dos-bulldozers.jpg" alt="Dos bulldozers en preparación de suelo" width="768" height="1024" loading="lazy"><span>Dos bulldozers en preparación de suelo</span></button>
+    <button type="button" data-t="Bulldozer con ripper" style="--r:0.750"><img src="img/bulldozer-ripper.jpg" alt="Bulldozer con ripper" width="768" height="1024" loading="lazy"><span>Bulldozer con ripper</span></button>
+  </div>
+  <div class="hilera">
+    <button type="button" data-t="Bulldozer D9N sobre cama baja" style="--r:1.778"><img src="img/d9n-cama-baja.jpg" alt="Bulldozer D9N sobre cama baja" width="1600" height="900" loading="lazy"><span>Bulldozer D9N sobre cama baja</span></button>
+    <button type="button" data-t="Traslado de bulldozer" style="--r:0.750"><img src="img/traslado-atardecer.jpg" alt="Traslado de bulldozer" width="768" height="1024" loading="lazy"><span>Traslado de bulldozer</span></button>
+    <button type="button" data-t="Equipo cargado en cama baja" style="--r:0.750"><img src="img/cama-baja-patio.jpg" alt="Equipo cargado en cama baja" width="768" height="1024" loading="lazy"><span>Equipo cargado en cama baja</span></button>
+  </div>
+  <div class="hilera">
+    <button type="button" data-t="D9R y D9N en preparación de terreno" style="--r:1.333"><img src="img/d9r-d9n-terreno.jpg" alt="D9R y D9N en preparación de terreno" width="1280" height="960" loading="lazy"><span>D9R y D9N en preparación de terreno</span></button>
+    <button type="button" data-t="Bulldozers en terreno" style="--r:0.564"><img src="img/bulldozers-al-sol.jpg" alt="Bulldozers en terreno" width="740" height="1312" loading="lazy"><span>Bulldozers en terreno</span></button>
+    <button type="button" data-t="D9R y D9N con ripper" style="--r:1.333"><img src="img/d9r-d9n-ripper.jpg" alt="D9R y D9N con ripper" width="1280" height="960" loading="lazy"><span>D9R y D9N con ripper</span></button>
   </div>
 </section>
-<section class="cta">
-  <div class="wrap cta-in">
-    <div><h2>¿Tiene un terreno que preparar?</h2><p>Cuéntenos dónde es y qué necesita, y le respondemos con una cotización.</p></div>
-    <div class="cta-btns">
-      <a class="btn wa-btn" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp</a>
-      <a class="btn claro" href="mailto:alcainomaquinarias@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Enviar correo</a>
-    </div>
-  </div>
+<dialog id="lb" aria-label="Foto ampliada"><button class="x" type="button" aria-label="Cerrar"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><img id="lb-img" alt=""><p id="lb-t"></p></dialog>
+<section class="cierre-trab">
+    <h2>¿Tiene un terreno que preparar?</h2>
+    <p>Cuéntenos dónde es y qué necesita, y le respondemos con una cotización.</p>
+    <p class="acciones"><a class="btn" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp</a>
+      <a class="enlace" href="mailto:alcainomaquinarias@gmail.com">Enviar correo</a></p>
 </section>
+</main>
 <footer class="pie">
   <div class="wrap pie-in">
     <div class="pie-marca">
@@ -109,7 +111,7 @@
   </form>
 </dialog>
 <a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>¿Dudas?</small>Escríbanos</span></a>
-<script src="menu.js?v=10"></script>
+<script src="menu.js?v=11"></script>
 <script>
 {
 const lb=document.getElementById('lb'),li=document.getElementById('lb-img'),lt=document.getElementById('lb-t');

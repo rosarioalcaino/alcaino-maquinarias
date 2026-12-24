@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" href="img/icono-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..800&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Zilla+Slab:wght@600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
-<link rel="stylesheet" href="estilos.css?v=12">
+<link rel="stylesheet" href="estilos.css?v=13">
 </head>
 <body>
 <header class="top">
@@ -28,35 +28,31 @@
     </nav>
   </div>
 </header>
-<section class="titulo">
-  <div class="wrap"><h1>Máquinas</h1><p>Equipos propios, mantenidos por nosotros.</p></div>
-  <img src="img/bulldozer-bandera.jpg" alt="Bulldozer Caterpillar" style="object-position:50% 48%" fetchpriority="high">
-</section>
 
-<section class="sec">
-  <div class="wrap flota">
-    <article class="tipo">
-      <div class="rota" aria-roledescription="carrusel" aria-label="Fotos de bulldozers"><img src="img/d9r-d9n-ripper.jpg" alt="Bulldozers Caterpillar D9R y D9N con ripper" loading="lazy" class="activa"><img src="img/d8n-faena.jpg" alt="Bulldozer CAT D8N en faena" loading="lazy"><img src="img/d9r-d9n-bandera.jpg" alt="Bulldozers D9R y D9N en terreno" loading="lazy"><img src="img/bulldozer-bandera.jpg" alt="Bulldozer Caterpillar al atardecer" loading="lazy"><img src="img/bulldozer-ripper.jpg" alt="Bulldozer con ripper" loading="lazy"><div class="puntos"><button type="button" aria-label="Foto 1 de 5" aria-current="true"></button><button type="button" aria-label="Foto 2 de 5"></button><button type="button" aria-label="Foto 3 de 5"></button><button type="button" aria-label="Foto 4 de 5"></button><button type="button" aria-label="Foto 5 de 5"></button></div></div>
-      <div><h2>Bulldozers</h2><ul><li>CAT D9R</li><li>CAT D9N</li><li>CAT D8N</li><li>CAT D6</li><li>CAT D4</li></ul></div>
-    </article>
-    <article class="tipo">
-      <div class="rota" aria-roledescription="carrusel" aria-label="Fotos de excavadoras"><img src="img/cama-baja-patio.jpg" alt="Excavadoras en el patio de la empresa" loading="lazy" class="activa"><div class="puntos"></div></div>
-      <div><h2>Excavadoras</h2><ul><li>CAT 320D2 L</li><li>Doosan Solar 225LC-V</li><li>Komatsu PC120</li></ul></div>
-    </article>
-    <article class="tipo">
-      <div class="rota" aria-roledescription="carrusel" aria-label="Fotos de camión"><img src="img/d9n-cama-baja.jpg" alt="Bulldozer D9N cargado en la cama baja" loading="lazy" class="activa"><img src="img/traslado-atardecer.jpg" alt="Traslado de bulldozer al atardecer" loading="lazy"><img src="img/cama-baja-patio.jpg" alt="Bulldozer sobre la cama baja" loading="lazy"><div class="puntos"><button type="button" aria-label="Foto 1 de 3" aria-current="true"></button><button type="button" aria-label="Foto 2 de 3"></button><button type="button" aria-label="Foto 3 de 3"></button></div></div>
-      <div><h2>Camión</h2><ul><li>Volvo FM11 430 HP + cama baja</li></ul></div>
-    </article>
+<section class="maq-foto">
+  <h1>Máquinas</h1>
+  <p>Equipos propios, mantenidos por nosotros.</p>
+  <figure><img src="img/d9r-d9n-bandera.jpg" alt="Bulldozers Caterpillar D9R y D9N en terreno" width="1280" height="960" fetchpriority="high">
+  <figcaption>CAT D9R a la izquierda y CAT D9N a la derecha</figcaption></figure>
+</section>
+<section class="flota">
+  <div class="modelos">
+    <h2>Bulldozers</h2>
+    <ul><li>CAT D9R</li><li>CAT D9N</li><li>CAT D8N</li><li>CAT D6</li><li>CAT D4</li></ul>
+    <h2>Excavadoras</h2>
+    <ul><li>CAT 320D2 L</li><li>Doosan Solar 225LC-V</li><li>Komatsu PC120</li></ul>
+    <h2>Camión</h2>
+    <ul><li>Volvo FM11 430&nbsp;HP + cama&nbsp;baja</li></ul>
+  </div>
+  <div class="al-lado">
+    <figure><img src="img/d8n-faena.jpg" alt="Bulldozer CAT D8N en faena" width="768" height="1024" loading="lazy"><figcaption>CAT D8N en faena</figcaption></figure>
+    <figure><img src="img/cama-baja-patio.jpg" alt="Cama baja con un bulldozer cargado y excavadoras atrás" width="768" height="1024" loading="lazy"><figcaption>Cama baja cargada, con excavadoras atrás</figcaption></figure>
   </div>
 </section>
-<section class="cta">
-  <div class="wrap cta-in">
-    <div><h2>¿Tiene un terreno que preparar?</h2><p>Cuéntenos dónde es y qué necesita, y le respondemos con una cotización.</p></div>
-    <div class="cta-btns">
-      <a class="btn wa-btn" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp</a>
-      <a class="btn claro" href="mailto:alcainomaquinarias@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Enviar correo</a>
-    </div>
-  </div>
+<section class="cierre-linea">
+  <h2>¿Tiene un terreno que preparar?</h2>
+  <p class="acciones"><a class="btn" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Escribir por WhatsApp</a>
+      <a class="enlace" href="mailto:alcainomaquinarias@gmail.com">Enviar correo</a></p>
 </section>
 <footer class="pie">
   <div class="wrap pie-in">
@@ -100,6 +96,6 @@
   </form>
 </dialog>
 <a class="wa-flota" href="https://wa.me/56991280516?text=Hola%2C%20vi%20su%20p%C3%A1gina%20web%20y%20quiero%20cotizar%20un%20servicio%20de%20maquinaria." rel="noopener" aria-label="Escribir por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><small>¿Dudas?</small>Escríbanos</span></a>
-<script src="menu.js?v=10"></script>
+<script src="menu.js?v=11"></script>
 </body>
 </html>
