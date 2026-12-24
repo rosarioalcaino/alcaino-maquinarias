@@ -1,0 +1,37 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "estilos.css",
+          "index.html",
+          "maquinas.html",
+          "servicios.html",
+          "trabajos.html"
+        ],
+        "createdAt": "2026-12-24T14:30:31.484Z",
+        "reason": "Agent: franja horizontal de huella de oruga, no es una barra lateral"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "maquinas.html"
+        ],
+        "createdAt": "2026-12-24T14:30:31.950Z",
+        "reason": "Agent: fotos del carrusel, se muestran por turnos"
+      }
+    ]
+  }
+}
