@@ -99,9 +99,9 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 
 /* ===== Máquinas: la máquina sale del bloque ===== */
 .maq-inicio{position:relative;height:clamp(470px,43vw,760px);margin-bottom:0;background:linear-gradient(100deg,rgba(36,26,19,.55),rgba(36,26,19,0) 60%),var(--suelo);color:#fff}
-.maq-inicio>div{padding:clamp(56px,7.4vw,130px) 0 0 var(--lado)}
-.maq-inicio h1{font-size:clamp(64px,12.3vw,236px);line-height:.9;letter-spacing:-.02em}
-.maq-inicio p{font-size:21px;margin:22px 0 0}
+.maq-inicio>div{padding:clamp(120px,13vw,230px) 0 0 var(--lado)}
+.maq-inicio h1{font-size:clamp(56px,7.6vw,118px)}
+.maq-inicio p{font-size:20px;margin:18px 0 0}
 .maq-inicio img{position:absolute;right:0;bottom:0;width:47vw;height:calc(100% - 2.6vw);object-fit:cover;object-position:50% 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 11%);mask-image:linear-gradient(90deg,transparent,#000 11%);filter:contrast(1.05) saturate(1.08)}
 .modelos li{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(32px,3.6vw,54px);line-height:1.2;font-variant-numeric:lining-nums;text-wrap:balance}
 .maq-bull{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(36px,6vw,96px);padding:clamp(64px,7vw,110px) var(--lado) clamp(170px,17vw,270px)}
@@ -253,7 +253,7 @@ dialog.cot form{position:relative;padding:32px}
   .transporte>div{position:relative;right:auto;width:auto;margin:-50px 12px 0}
   .maq-inicio{height:auto;padding-bottom:86vw}
   .maq-inicio>div{padding-top:32px}
-  .maq-inicio h1{font-size:19.5vw}
+  .maq-inicio h1{font-size:60px}
   .maq-inicio p{font-size:18px;margin-top:12px}
   .maq-inicio img{width:92vw;height:82vw}
   .maq-bull{padding-top:48px;padding-bottom:190px}
