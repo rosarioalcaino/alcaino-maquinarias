@@ -33,7 +33,7 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 .top{position:sticky;top:0;z-index:20;background:var(--tinta);color:#fff}
 .top-in{display:flex;align-items:center;gap:14px;min-height:76px;flex-wrap:wrap}
 .marca{margin-right:auto;text-decoration:none}
-.marca img{width:200px}
+.marca img{width:60px}
 .menu{display:flex;align-items:center;gap:4px}
 .menu>a{text-decoration:none;font-weight:500;font-size:16px;padding:12px}
 .menu>a:hover{text-decoration:underline;text-decoration-thickness:2px}
@@ -186,8 +186,8 @@ dialog.cot form{position:relative;padding:32px}
 .pie{background:var(--tinta);color:#cfc3ba;padding:52px 0 28px;font-size:16px}
 .oscuro+.pie{border-top:1px solid #4d3e33}
 .pie-in{display:grid;grid-template-columns:1.6fr .8fr 1.2fr;gap:40px}
-.pie .marca{display:block;margin:-6px 0 18px -6px}
-.pie .marca img{width:230px}
+.pie .marca{display:block;margin:-8px 0 18px -8px}
+.pie .marca img{width:290px}
 .pie p{margin:0}
 .pie .slogan{font:700 30px/1.15 "Zilla Slab",Georgia,serif;color:#fff}
 .pie .pie-tit{font:600 17px Archivo,Arial,sans-serif;color:#fff;margin-bottom:12px}
@@ -223,7 +223,7 @@ dialog.cot form{position:relative;padding:32px}
   :root{--lado:20px}
   h1{font-size:46px}
   .top-in{min-height:66px;gap:10px}
-  .marca img{width:164px}
+  .marca img{width:52px}
   .burger{display:grid;place-items:center;width:48px;height:48px;margin-right:-12px;border:0;background:none;font-size:25px;color:#fff;cursor:pointer}
   .menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:0 0 16px}
   .menu.abierto{display:flex}
