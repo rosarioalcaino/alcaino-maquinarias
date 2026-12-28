@@ -1,8 +1,9 @@
 /* Alcaino Maquinarias: estilos
    Colores sacados de las fotos: tierra (café), cielo (gris azulado) y el amarillo del logo.
    Cada página tiene su propia composición; se repiten la letra, los colores, el encabezado y el pie.
-   Títulos en Zilla Slab, texto en Archivo. Barlow Condensed solo en el nombre del logo. */
-:root{--tinta:#241a13;--tierra:#5e3520;--cielo:#d9e2e7;--am:#f5b800;--texto:#4a3d34;--linea:#cdc5bf;--wa:#25d366;--lado:max(28px,calc((100vw - 1240px)/2))}
+   Las máquinas van recortadas del cielo para que sobresalgan; la textura café es tierra de sus fotos.
+   El corte en diagonal repite el ángulo de la A del logo. Títulos en Zilla Slab, texto en Archivo. */
+:root{--tinta:#241a13;--tierra:#5e3520;--cielo:#d9e2e7;--am:#f5b800;--texto:#4a3d34;--linea:#cdc5bf;--wa:#25d366;--suelo:url(img/tierra.jpg) center/cover var(--tierra);--sombra:0 30px 60px -22px rgba(36,20,10,.55),0 8px 18px -8px rgba(36,20,10,.3);--lado:max(28px,calc((100vw - 1240px)/2))}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px;accent-color:var(--tierra)}
 body{margin:0;background:#fff;color:var(--tinta);font:17px/1.6 Archivo,Arial,sans-serif;overflow-x:clip}
@@ -16,7 +17,7 @@ ul,dl,figure{margin:0;padding:0;list-style:none}
 a{color:inherit;text-underline-offset:4px}
 img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--tierra);outline-offset:3px}
-.top :focus-visible,.pie :focus-visible,.presenta :focus-visible,.con-excavadora :focus-visible,.cierre-foto :focus-visible,.oscuro :focus-visible,.datos :focus-visible{outline-color:var(--am)}
+.top :focus-visible,.pie :focus-visible,.presenta :focus-visible,.cierre-foto :focus-visible,.oscuro :focus-visible,.datos :focus-visible{outline-color:var(--am)}
 figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
@@ -31,13 +32,8 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 .wrap{padding:0 var(--lado)}
 .top{position:sticky;top:0;z-index:20;background:var(--tinta);color:#fff}
 .top-in{display:flex;align-items:center;gap:14px;min-height:76px;flex-wrap:wrap}
-.marca{display:flex;align-items:center;gap:14px;text-decoration:none;margin-right:auto;color:#fff}
-.marca img{width:84px}
-.marca-linea{width:2px;height:38px;background:#66574c}
-.marca span{display:flex;flex-direction:column;line-height:1}
-.marca b,.marca small{font-family:"Barlow Condensed",sans-serif}
-.marca b{font-weight:700;font-size:28px;letter-spacing:1.5px}
-.marca small{font-weight:600;font-size:11px;letter-spacing:4.2px;color:var(--am);margin-top:3px}
+.marca{margin-right:auto;text-decoration:none}
+.marca img{width:200px}
 .menu{display:flex;align-items:center;gap:4px}
 .menu>a{text-decoration:none;font-weight:500;font-size:16px;padding:12px}
 .menu>a:hover{text-decoration:underline;text-decoration-thickness:2px}
@@ -46,85 +42,118 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 .menu .nav-cta:hover{background:#ffd147;text-decoration:none}
 .burger{display:none}
 
-/* ===== Inicio: el título va en el cielo de la foto ===== */
-.portada{position:relative}
-.portada img{width:100%;height:clamp(520px,50vw,860px);object-fit:cover;object-position:50% 12%}
-@media(min-width:1700px){.portada img{object-position:50% 23%}}
-.portada h1{position:absolute;left:var(--lado);right:var(--lado);top:clamp(28px,3.2vw,52px);max-width:17em;font-size:clamp(44px,5.3vw,84px)}
-.presenta{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(36px,7vw,110px);padding:clamp(40px,4.5vw,68px) var(--lado);background:var(--tierra);color:#fff}
-.presenta p{font-size:clamp(20px,1.8vw,25px);line-height:1.45;margin-bottom:28px;max-width:36em}
-.presenta ul{align-self:center;font-size:19px;line-height:1.75}
-.presenta b,.modelos li,.fono{font-variant-numeric:lining-nums}
-.presenta b{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:27px}
-.historia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,100px);padding:0 var(--lado) 0 0}
-.historia figure img{width:100%;height:100%;object-fit:cover;object-position:40% 50%}
-.historia>div{padding:clamp(56px,7vw,110px) 0}
+/* ===== Inicio: el título queda entre el cielo y las máquinas ===== */
+.portada{position:relative;height:54vw;overflow:hidden;background:var(--tinta)}
+.portada img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 17%}
+.portada .fondo{filter:brightness(.5) sepia(.35) saturate(1.1)}
+.portada .frente{filter:contrast(1.06) saturate(1.12)}
+.portada::after{content:"";position:absolute;inset:62% 0 0;background:linear-gradient(rgba(36,26,19,0),rgba(36,26,19,.62))}
+.portada h1{position:absolute;left:var(--lado);right:0;top:5.4vw;font-size:6.7vw;line-height:1;color:#fff;max-width:13.4em}
+.presenta{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);margin:-7vw var(--lado) 0;box-shadow:var(--sombra)}
+.presenta>div{background:var(--suelo);color:#fff;padding:clamp(32px,4vw,60px)}
+.presenta p{font-size:clamp(19px,1.6vw,23px);line-height:1.48;margin-bottom:28px;max-width:34em}
+.presenta ul{background:#fff;padding:clamp(24px,2.6vw,40px) clamp(28px,3.4vw,52px);display:grid;align-content:center}
+.presenta li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:9px 0;color:var(--texto)}
+.presenta b{font-family:"Zilla Slab",Georgia,serif;font-variant-numeric:lining-nums;font-size:clamp(30px,2.9vw,42px);line-height:1.1;color:var(--tierra);white-space:nowrap}
+.presenta li b{order:1}
+.presenta li span::first-letter{text-transform:uppercase}
+.historia{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(40px,7vw,110px);align-items:center;padding:clamp(72px,9vw,140px) var(--lado)}
+.historia figure{position:relative;padding:0 18% 26% 0}
+.historia figure img{width:100%;box-shadow:var(--sombra)}
+.historia figure img+img{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:1;object-fit:cover;object-position:80% 48%;border:8px solid #fff}
 .historia p{max-width:62ch;color:var(--texto)}
 .historia .entrada{font-size:21px;line-height:1.5;color:var(--tinta);margin:22px 0 20px}
-.mv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;margin-top:40px}
-.mv h3{font-size:22px;line-height:1.4}
+.mv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 28px;margin-top:36px}
+.mv h3{font-size:22px;line-height:1.4;color:var(--tierra)}
 .mv p{margin:0}
-.cierre-foto{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--tinta);color:#fff}
-.cierre-foto>div{padding:clamp(56px,7vw,110px) clamp(28px,5vw,80px) clamp(56px,7vw,110px) var(--lado);align-self:center}
-.cierre-foto h2{font-size:clamp(38px,4.6vw,68px);margin-bottom:18px}
+.cierre-foto{position:relative;background:var(--tinta);color:#fff;overflow:hidden}
+.cierre-foto img{position:absolute;right:0;top:0;width:56%;height:100%;object-fit:cover;object-position:50% 38%}
+.cierre-foto>div{position:relative;z-index:1;width:64%;background:var(--suelo);clip-path:polygon(0 0,100% 0,calc(100% - 13vw) 100%,0 100%);padding:clamp(72px,8vw,130px) 15vw clamp(72px,8vw,130px) var(--lado)}
+.cierre-foto h2{font-size:clamp(36px,4.2vw,64px);margin-bottom:18px}
 .cierre-foto p{font-size:19px;max-width:40ch}
-.cierre-foto img{width:100%;height:100%;max-height:620px;object-fit:cover;object-position:50% 40%}
 .cierre-foto .acciones{max-width:none}
 
-/* ===== Servicios: cada máquina con su propio bloque ===== */
-.serv-inicio{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 48px;padding:clamp(40px,5vw,76px) var(--lado) clamp(28px,3vw,44px)}
-.serv-inicio p{margin:0;font-size:19px;max-width:42ch;color:var(--texto)}
-.con-bulldozer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);padding-right:var(--lado)}
-.con-bulldozer figure{position:relative}
-.con-bulldozer figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 58%}
-.con-bulldozer>div{padding:clamp(8px,2vw,32px) 0 clamp(48px,6vw,88px)}
-.con-bulldozer article{margin-top:30px}
-.con-bulldozer h3{font-size:30px;margin-bottom:6px}
-.con-bulldozer p,.transporte p{margin:0;color:var(--texto);font-size:18px}
+/* ===== Servicios ===== */
+.serv-inicio{position:relative;background:var(--suelo);color:#fff;overflow:hidden}
+.serv-inicio>div{position:relative;z-index:1;width:52%;padding:clamp(56px,7vw,116px) 0 clamp(130px,14vw,220px) var(--lado)}
+.serv-inicio h1{font-size:clamp(56px,7.6vw,118px);margin-bottom:18px}
+.serv-inicio p{font-size:20px;max-width:34ch;margin:0}
+.serv-inicio img{position:absolute;right:0;top:0;width:56%;height:100%;object-fit:cover;object-position:50% 52%;clip-path:polygon(13vw 0,100% 0,100% 100%,0 100%)}
+.con-bulldozer{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.5fr);gap:clamp(28px,5vw,76px);margin:clamp(-130px,-8vw,-84px) var(--lado) 0;background:#fff;padding:clamp(36px,4.4vw,68px);box-shadow:var(--sombra)}
+.con-bulldozer>div{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(28px,4vw,60px)}
 .con-bulldozer h2,.transporte h2{color:var(--tierra)}
-.con-excavadora{background:var(--tierra);color:#fff;padding:clamp(52px,6vw,92px) var(--lado)}
-.con-excavadora>div{columns:2;column-gap:clamp(32px,6vw,96px);margin-top:36px}
-.con-excavadora article{break-inside:avoid;padding-bottom:32px}
-.con-excavadora h3{font-size:30px;margin-bottom:6px}
-.con-excavadora p{margin:0;font-size:18px}
-.transporte{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);align-items:end}
-.transporte img{order:1;width:100%}
-.transporte>div{padding:40px clamp(28px,4vw,64px) clamp(28px,3vw,48px) var(--lado)}
-.transporte h2{margin-bottom:20px}
+.con-bulldozer h3,.con-excavadora h3{font-size:28px;margin-bottom:6px}
+.con-bulldozer p,.transporte p{margin:0;color:var(--texto);font-size:18px}
+.con-excavadora{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px);align-items:start;margin-top:clamp(130px,13vw,200px);background:var(--tinta);color:#fff;padding:0 var(--lado) clamp(56px,7vw,110px)}
+.con-excavadora figure{margin-top:-70px}
+.con-excavadora img{width:100%;aspect-ratio:4/4.6;object-fit:cover;object-position:0 62%;box-shadow:var(--sombra)}
+.con-excavadora>div{padding-top:clamp(48px,5vw,80px)}
+.con-excavadora h2{color:var(--am);margin-bottom:8px}
+.con-excavadora article{margin-top:28px}
+.con-excavadora p{margin:0;font-size:18px;color:#e3d8cf}
+.transporte{position:relative;padding-bottom:70px;background:linear-gradient(#fff,#fff)}
+.transporte img{width:100%;height:clamp(420px,48vw,820px);object-fit:cover;object-position:50% 60%}
+.transporte>div{position:absolute;right:var(--lado);bottom:0;width:min(480px,86%);background:#fff;padding:clamp(28px,3.4vw,52px);box-shadow:var(--sombra)}
+.transporte h2{margin-bottom:16px}
 .transporte h3{margin-bottom:6px}
-.cierre-simple{padding:clamp(56px,7vw,110px) var(--lado);background:var(--cielo)}
-.cierre-simple h2{margin-bottom:12px}
+.cierre-simple{padding:clamp(64px,8vw,120px) var(--lado)}
+.cierre-simple h2{font-size:clamp(36px,4.6vw,68px);margin-bottom:14px}
 .cierre-simple p{font-size:19px;margin-bottom:0}
+.cierre-simple .acciones{margin-top:26px}
 
-/* ===== Máquinas: foto de frente y los modelos en grande ===== */
-.maq-foto{background:linear-gradient(var(--cielo) 62%,#fff 62%);padding:clamp(32px,3.6vw,56px) var(--lado) 0;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:0 36px}
-.maq-foto p{margin:0;font-size:19px}
-.maq-foto figure{grid-column:1/-1;margin-top:28px}
-.maq-foto img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:50% 72%}
-.flota{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,96px);padding:clamp(48px,6vw,88px) var(--lado)}
-.modelos h2{font:600 19px Archivo,Arial,sans-serif;color:var(--texto);margin:44px 0 4px}
-.modelos h2:first-child{margin-top:0}
-.modelos li{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(36px,4.6vw,66px);line-height:1.14;text-wrap:balance}
-.al-lado{display:grid;gap:40px;align-content:start}
-.al-lado figure+figure{margin-left:18%}
-.cierre-linea{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin:0 var(--lado);padding:40px 0 clamp(48px,6vw,88px);border-top:2px solid var(--tinta)}
+/* ===== Máquinas: la máquina sale del bloque ===== */
+.maq-inicio{position:relative;height:clamp(470px,43vw,760px);margin-bottom:0;background:linear-gradient(100deg,rgba(36,26,19,.55),rgba(36,26,19,0) 60%),var(--suelo);color:#fff}
+.maq-inicio>div{padding:clamp(56px,7.4vw,130px) 0 0 var(--lado)}
+.maq-inicio h1{font-size:clamp(64px,12.3vw,236px);line-height:.9;letter-spacing:-.02em}
+.maq-inicio p{font-size:21px;margin:22px 0 0}
+.maq-inicio img{position:absolute;right:0;bottom:0;width:47vw;height:calc(100% - 2.6vw);object-fit:cover;object-position:50% 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 11%);mask-image:linear-gradient(90deg,transparent,#000 11%);filter:contrast(1.05) saturate(1.08)}
+.modelos li{font-family:"Zilla Slab",Georgia,serif;font-weight:700;font-size:clamp(32px,3.6vw,54px);line-height:1.2;font-variant-numeric:lining-nums;text-wrap:balance}
+.maq-bull{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.9fr);gap:clamp(36px,6vw,96px);padding:clamp(64px,7vw,110px) var(--lado) clamp(170px,17vw,270px)}
+.maq-bull h2,.maq-exc h2,.maq-camion h2{margin-bottom:18px}
+.maq-bull h2{color:var(--tierra)}
+.maq-bull .modelos li{border-bottom:1px solid var(--linea);padding:6px 0}
+.par{position:relative;margin-top:clamp(40px,7vw,120px)}
+.par img{width:100%}
+.par figure:first-child{width:82%}
+.par figure:first-child img{box-shadow:var(--sombra)}
+.par figure+figure{position:absolute;right:0;bottom:-130px;width:34%}
+.par figure+figure img{border:8px solid #fff;box-shadow:var(--sombra)}
+.par figure:first-child figcaption{max-width:60%}
+.maq-exc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,110px);align-items:center;background:var(--tinta);color:#fff;padding:0 var(--lado)}
+.maq-exc figure{margin:-70px 0;position:relative;z-index:2}
+.maq-exc img{width:100%;aspect-ratio:1;object-fit:cover;object-position:0 62%;box-shadow:var(--sombra)}
+.maq-exc h2,.maq-camion h2{color:var(--am)}
+.maq-camion{position:relative;overflow:hidden;background:linear-gradient(rgba(36,26,19,.1),rgba(36,26,19,.5)),var(--suelo);color:#fff;padding-top:clamp(120px,11vw,180px)}
+.maq-camion>div{padding:0 var(--lado);margin-bottom:1vw}
+.maq-camion .modelos li{font-size:clamp(36px,5vw,86px)}
+.maq-camion img{width:100%;position:relative;filter:contrast(1.04)}
+.cierre-linea{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;padding:clamp(48px,5.4vw,84px) var(--lado)}
 .cierre-linea .acciones{margin:0}
 
-/* ===== Trabajos: muro de fotos sobre fondo tierra ===== */
+/* ===== Trabajos: foto, proyectos montados encima y muro de fotos ===== */
 .oscuro{display:block;background:var(--tinta);color:#fff}
-.trab-inicio{padding:clamp(40px,5vw,76px) 20px 0;text-align:center}
-.trab-inicio p{font-size:19px;margin:14px 0 0}
-.proyectos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(32px,6vw,96px);max-width:1080px;margin:0 auto;padding:clamp(40px,4.6vw,68px) 28px clamp(44px,5vw,76px)}
-.proyectos h2{font-size:clamp(26px,2.4vw,34px);color:var(--am);margin-bottom:10px}
+.trab-inicio{position:relative;height:clamp(460px,46vw,800px);overflow:hidden}
+.trab-inicio img{width:100%;height:100%;object-fit:cover;object-position:50% 66%}
+.trab-inicio::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(36,26,19,.9),rgba(36,26,19,.5) 48%,rgba(36,26,19,0) 78%),linear-gradient(0deg,var(--tinta),rgba(36,26,19,0) 45%)}
+.trab-inicio>div{position:absolute;z-index:1;left:var(--lado);top:clamp(48px,6vw,110px)}
+.trab-inicio h1{font-size:clamp(50px,7.6vw,126px);max-width:6em}
+.trab-inicio p{font-size:20px;margin:20px 0 0}
+.proyectos{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.25fr;align-items:start;margin:clamp(-120px,-8vw,-70px) var(--lado) clamp(56px,6vw,96px)}
+.proyectos article{padding:clamp(28px,3.4vw,54px);box-shadow:var(--sombra)}
+.proyectos article:first-child{background:#fff;color:var(--tinta)}
+.proyectos article+article{background:var(--suelo);margin-top:44px}
+.proyectos h2{font-size:clamp(28px,2.9vw,42px);margin-bottom:12px}
+.proyectos article:first-child h2{color:var(--tierra)}
 .proyectos p{margin:0;font-size:18px}
-.fotos{display:grid;gap:20px;padding:0 20px}
-.hilera{display:flex;gap:12px}
+.fotos{display:grid;gap:22px;padding:0 20px}
+.hilera{display:flex;gap:14px}
 .fotos button{all:unset;cursor:zoom-in;flex:var(--r) 1 0;min-width:0}
 .fotos button:focus-visible{outline:3px solid var(--am);outline-offset:3px}
-.fotos img{width:100%}
-.fotos span{display:block;padding-top:8px;font-size:15px;line-height:1.35;color:#d9cfc7}
+.fotos img{width:100%;box-shadow:0 18px 30px -14px rgba(0,0,0,.7);transition:filter .2s}
+.fotos button:hover img{filter:brightness(1.1)}
+.fotos span{display:block;padding-top:9px;font-size:15px;line-height:1.35;color:#d9cfc7}
 .cierre-trab{text-align:center;padding:clamp(64px,8vw,120px) 28px}
-.cierre-trab h2{margin-bottom:12px}
+.cierre-trab h2{font-size:clamp(34px,4.4vw,64px);margin-bottom:12px}
 #lb{border:0;padding:0;background:transparent;max-width:min(94vw,1000px)}
 #lb::backdrop{background:rgba(20,13,8,.94)}
 #lb img{max-height:84vh;margin:0 auto}
@@ -165,7 +194,8 @@ dialog.cot form{position:relative;padding:32px}
 .pie{background:var(--tinta);color:#cfc3ba;padding:52px 0 28px;font-size:16px}
 .oscuro+.pie{border-top:1px solid #4d3e33}
 .pie-in{display:grid;grid-template-columns:1.6fr .8fr 1.2fr;gap:40px}
-.pie .marca{display:inline-flex;margin-bottom:20px}
+.pie .marca{display:block;margin:-6px 0 18px -6px}
+.pie .marca img{width:230px}
 .pie p{margin:0}
 .pie .slogan{font:700 30px/1.15 "Zilla Slab",Georgia,serif;color:#fff}
 .pie .pie-tit{font:600 17px Archivo,Arial,sans-serif;color:#fff;margin-bottom:12px}
@@ -183,19 +213,15 @@ dialog.cot form{position:relative;padding:32px}
 
 /* Tablet */
 @media(max-width:900px){
-  .presenta,.historia,.con-bulldozer,.cierre-foto,.transporte,.flota,.contacto{grid-template-columns:1fr}
-  .historia,.con-bulldozer{padding-right:0;gap:0}
-  .historia>div,.con-bulldozer>div,.cierre-foto>div,.transporte>div{padding:40px var(--lado)}
-  .historia figure img,.con-bulldozer figure img{position:static;height:auto;aspect-ratio:4/3}
-  .con-bulldozer figure img{object-position:50% 56%}
-  .historia figure img{object-position:50% 62%}
-  .cierre-foto img{order:-1;max-height:none;height:auto;aspect-ratio:4/3}
-  .transporte img{order:-1}
   .menu{padding-bottom:12px}
-  .portada img{height:auto;aspect-ratio:4/3}
-  .portada h1{top:20px;font-size:clamp(34px,5.6vw,50px)}
-  .al-lado{grid-template-columns:1fr 1fr;gap:20px}
-  .al-lado figure+figure{margin:48px 0 0}
+  .presenta,.historia,.con-bulldozer,.con-excavadora,.maq-bull,.maq-exc,.proyectos,.contacto{grid-template-columns:minmax(0,1fr)}
+  .historia figure{max-width:560px}
+  .con-excavadora figure,.maq-exc figure{max-width:520px}
+  .maq-exc figure{margin-bottom:0}
+  .maq-exc{padding-bottom:56px}
+  .con-excavadora>div{padding-top:0}
+  .maq-camion{padding-top:56px}
+  .proyectos article+article{margin:0 0 0 24px}
   .datos,.en-pagina{padding:40px var(--lado)}
   .pie-in{grid-template-columns:1fr 1fr}
   .pie-marca{grid-column:1/-1}
@@ -205,28 +231,54 @@ dialog.cot form{position:relative;padding:32px}
   :root{--lado:20px}
   h1{font-size:46px}
   .top-in{min-height:66px;gap:10px}
-  .marca{gap:10px}
-  .marca img{width:64px}.marca-linea{height:30px}
-  .marca b{font-size:23px}.marca small{font-size:10px;letter-spacing:3px}
+  .marca img{width:164px}
   .burger{display:grid;place-items:center;width:48px;height:48px;margin-right:-12px;border:0;background:none;font-size:25px;color:#fff;cursor:pointer}
   .menu{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding:0 0 16px}
   .menu.abierto{display:flex}
   .menu>a{padding:14px 0;font-size:18px;border-bottom:1px solid #4d3e33}
   .menu .nav-cta{margin:14px 0 0;text-align:center;border:0}
-  .portada img{aspect-ratio:1;object-position:40% 50%}
-  .portada{display:flex;flex-direction:column-reverse;background:var(--cielo)}
-  .portada h1{position:static;padding:28px 20px 24px;font-size:40px}
+  .portada{height:112vw}
+  .portada img{object-position:30% 0}
+  .portada h1{top:6.5vw;font-size:10.3vw;line-height:1.02;right:12px}
+  .presenta{margin:-16vw 12px 0}
+  .presenta>div{padding:26px 22px}
+  .presenta ul{padding:16px 22px}
   .presenta .btn,.acciones .btn{width:100%}
   .enlace{margin:8px 0 0}
   .presenta .enlace,.acciones .enlace{display:block;text-align:center}
-  .con-excavadora>div{columns:1}
-  .maq-foto{display:block;padding:32px 0 0}
-  .maq-foto h1,.maq-foto p,.maq-foto figcaption{padding-left:20px;padding-right:20px}
-  .maq-foto p{margin-top:8px}
-  .maq-foto img{aspect-ratio:4/3}
+  .cierre-foto img{position:static;width:100%;height:auto;aspect-ratio:1;object-position:50% 45%}
+  .cierre-foto{display:flex;flex-direction:column-reverse}
+  .cierre-foto>div{width:100%;margin-top:-20vw;clip-path:polygon(0 18vw,100% 0,100% 100%,0 100%);padding:calc(18vw + 24px) 20px 48px}
+  .serv-inicio>div{width:100%;padding:36px 20px 28px}
+  .serv-inicio h1{font-size:60px}
+  .serv-inicio img{position:static;width:100%;height:auto;aspect-ratio:1;clip-path:polygon(0 16vw,100% 0,100% 100%,0 100%);margin-top:-12vw}
+  .con-bulldozer{margin:-70px 12px 0;padding:28px 22px}
+  .con-bulldozer>div{grid-template-columns:1fr;gap:22px}
+  .con-excavadora{margin-top:120px}
+  .con-excavadora article{margin-top:22px}
+  .transporte{padding-bottom:0}
+  .transporte img{height:auto;aspect-ratio:4/3}
+  .transporte>div{position:relative;right:auto;width:auto;margin:-50px 12px 0}
+  .maq-inicio{height:auto;padding-bottom:78vw}
+  .maq-inicio>div{padding-top:32px}
+  .maq-inicio h1{font-size:19.5vw}
+  .maq-inicio p{font-size:18px;margin-top:12px}
+  .maq-inicio img{width:92vw;height:82vw}
+  .maq-bull{padding-top:48px;padding-bottom:190px}
+  .par{margin-top:0}
+  .par figure:first-child{width:94%}
+  .par figure+figure{width:46%;bottom:-118px}
+  .par figure:first-child figcaption{max-width:46%}
+  .maq-camion img{width:150%;max-width:none;margin-left:-18%}
   .cierre-linea .acciones{width:100%}
-  .proyectos{grid-template-columns:1fr;padding-left:20px;padding-right:20px}
-  .trab-inicio{text-align:left}
+  .trab-inicio{height:118vw}
+  .trab-inicio img{object-position:35% 50%}
+  .trab-inicio::after{background:linear-gradient(180deg,rgba(36,26,19,.92),rgba(36,26,19,.6) 38%,rgba(36,26,19,.1) 65%,var(--tinta))}
+  .trab-inicio>div{top:32px;right:20px}
+  .trab-inicio h1{font-size:14.5vw}
+  .proyectos{margin-left:12px;margin-right:12px}
+  .proyectos article{padding:26px 22px}
+  .proyectos article+article{margin-left:0}
   .fotos{padding:0 8px;gap:8px}
   .hilera{flex-wrap:wrap;gap:14px 8px}
   .hilera button{flex-basis:calc(50% - 4px);flex-grow:0}
