@@ -91,15 +91,11 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 .con-excavadora h2{color:var(--am);margin-bottom:8px}
 .con-excavadora article{margin-top:28px}
 .con-excavadora p{margin:0;font-size:18px;color:#e3d8cf}
-.transporte{position:relative;padding-bottom:70px;background:linear-gradient(#fff,#fff)}
+.transporte{position:relative;padding-bottom:120px;background:linear-gradient(#fff,#fff)}
 .transporte img{width:100%;height:clamp(420px,48vw,820px);object-fit:cover;object-position:50% 60%}
-.transporte>div{position:absolute;right:var(--lado);bottom:0;width:min(480px,86%);background:#fff;padding:clamp(28px,3.4vw,52px);box-shadow:var(--sombra)}
+.transporte>div{position:absolute;right:var(--lado);bottom:56px;width:min(480px,86%);background:#fff;padding:clamp(28px,3.4vw,52px);box-shadow:var(--sombra)}
 .transporte h2{margin-bottom:16px}
 .transporte h3{margin-bottom:6px}
-.cierre-simple{padding:clamp(64px,8vw,120px) var(--lado)}
-.cierre-simple h2{font-size:clamp(36px,4.6vw,68px);margin-bottom:14px}
-.cierre-simple p{font-size:19px;margin-bottom:0}
-.cierre-simple .acciones{margin-top:26px}
 
 /* ===== Máquinas: la máquina sale del bloque ===== */
 .maq-inicio{position:relative;height:clamp(470px,43vw,760px);margin-bottom:0;background:linear-gradient(100deg,rgba(36,26,19,.55),rgba(36,26,19,0) 60%),var(--suelo);color:#fff}
@@ -127,8 +123,6 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 .maq-camion>div{padding:0 var(--lado);margin-bottom:1vw}
 .maq-camion .modelos li{font-size:clamp(36px,5vw,86px)}
 .maq-camion img{width:100%;position:relative;filter:contrast(1.04)}
-.cierre-linea{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;padding:clamp(48px,5.4vw,84px) var(--lado)}
-.cierre-linea .acciones{margin:0}
 
 /* ===== Trabajos: foto, proyectos montados encima y muro de fotos ===== */
 .oscuro{display:block;background:var(--tinta);color:#fff}
@@ -145,15 +139,13 @@ figcaption{font-size:15px;color:var(--texto);padding-top:8px}
 .proyectos h2{font-size:clamp(28px,2.9vw,42px);margin-bottom:12px}
 .proyectos article:first-child h2{color:var(--tierra)}
 .proyectos p{margin:0;font-size:18px}
-.fotos{display:grid;gap:22px;padding:0 20px}
+.fotos{display:grid;gap:22px;padding:0 20px clamp(48px,5vw,80px)}
 .hilera{display:flex;gap:14px}
 .fotos button{all:unset;cursor:zoom-in;flex:var(--r) 1 0;min-width:0}
 .fotos button:focus-visible{outline:3px solid var(--am);outline-offset:3px}
 .fotos img{width:100%;box-shadow:0 18px 30px -14px rgba(0,0,0,.7);transition:filter .2s}
 .fotos button:hover img{filter:brightness(1.1)}
 .fotos span{display:block;padding-top:9px;font-size:15px;line-height:1.35;color:#d9cfc7}
-.cierre-trab{text-align:center;padding:clamp(64px,8vw,120px) 28px}
-.cierre-trab h2{font-size:clamp(34px,4.4vw,64px);margin-bottom:12px}
 #lb{border:0;padding:0;background:transparent;max-width:min(94vw,1000px)}
 #lb::backdrop{background:rgba(20,13,8,.94)}
 #lb img{max-height:84vh;margin:0 auto}
@@ -256,7 +248,7 @@ dialog.cot form{position:relative;padding:32px}
   .con-bulldozer>div{grid-template-columns:1fr;gap:22px}
   .con-excavadora{margin-top:120px}
   .con-excavadora article{margin-top:22px}
-  .transporte{padding-bottom:0}
+  .transporte{padding-bottom:40px}
   .transporte img{height:auto;aspect-ratio:4/3}
   .transporte>div{position:relative;right:auto;width:auto;margin:-50px 12px 0}
   .maq-inicio{height:auto;padding-bottom:86vw}
@@ -270,7 +262,6 @@ dialog.cot form{position:relative;padding:32px}
   .par figure+figure{width:46%;bottom:-118px}
   .par figure:first-child figcaption{max-width:46%}
   .maq-camion img{width:150%;max-width:none;margin-left:-18%}
-  .cierre-linea .acciones{width:100%}
   .trab-inicio{height:118vw}
   .trab-inicio img{object-position:35% 50%}
   .trab-inicio::after{background:linear-gradient(180deg,rgba(36,26,19,.92),rgba(36,26,19,.6) 38%,rgba(36,26,19,.1) 65%,var(--tinta))}
@@ -279,7 +270,7 @@ dialog.cot form{position:relative;padding:32px}
   .proyectos{margin-left:12px;margin-right:12px}
   .proyectos article{padding:26px 22px}
   .proyectos article+article{margin-left:0}
-  .fotos{padding:0 8px;gap:8px}
+  .fotos{padding:0 8px 40px;gap:8px}
   .hilera{flex-wrap:wrap;gap:14px 8px}
   .hilera button{flex-basis:calc(50% - 4px);flex-grow:0}
   .hilera button[style*="1.3"],.hilera button[style*="1.7"],.hilera button[style*="0.56"]{flex-basis:100%}
